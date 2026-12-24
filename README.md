@@ -1,3 +1,3 @@
 # IJM
 
-Repository for the IJM project.
+Repository for the ("IJM") project.
